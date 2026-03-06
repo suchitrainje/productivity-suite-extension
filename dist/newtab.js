@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",()=>{const e=document.querySelector('[data-testid="widget-notes"]'),t=document.querySelector('[data-testid="widget-sessions"]');chrome.storage.local.get(["notes","sessions"],n=>{e.innerText=n.notes||"";const s=n.sessions||{};Object.keys(s).forEach(e=>{const n=document.createElement("div");n.innerText=e,t.appendChild(n)})})});
